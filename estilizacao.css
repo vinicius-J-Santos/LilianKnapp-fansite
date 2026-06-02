@@ -1,0 +1,234 @@
+/* ==========================
+        PAGINA INDEX
+   ========================== */
+body {
+    background-color: #f4c54e;
+}
+.titulo {
+    font-size: 35px;
+    top: 5%;
+    left: 10%;
+    width: 100%;
+    display: flex;  
+    flex-direction: column;
+    position: fixed;
+}
+#gen {
+    color: #ff1818;
+    font-family: Bradley Hand, cursive;
+    font-size: 80px;
+    left: 430px;
+    top: 185px;
+    transform:rotate(-10deg);
+    position: fixed;
+}
+main {
+    position: fixed;
+    left: 40%;
+    right: 40%;
+    bottom: -45%;
+    width: 20%;
+    height: 50%;
+
+    border: 2px solid black;
+    border-radius: 45px 45px 0 0;
+    background-color: #e1ac24;
+
+    display: flex;
+    flex-direction: column; 
+    gap: 8px; 
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+
+    transition: bottom 0.3s;
+}
+main:hover {
+    bottom: -5px;
+}
+.barra {
+    width: 50%;
+    height: 1.5%;
+    bottom: 3%;
+    background: rgb(83, 69, 33);
+    border-radius: 3px;
+}
+
+a, a:visited, a:active {
+    text-decoration: none;
+    color: black;
+}
+a:hover {
+    color: #001069;
+}
+
+
+#Lili1 {
+    top: 50%;
+    left: -15%;
+    width: 55%;
+    position: fixed;
+}
+#Lili2 {
+    width: 48%;
+    right: -10%;
+    top: 0%;
+    position: fixed;
+}
+/* ==========================
+       FIM PAGINA INDEX
+   ========================== */
+/* ==========================
+      PAGINA BIOGRAFIA
+   ========================== */
+
+#voltar {
+    background-color: #e1ac24;
+    width: 10%;
+    height: 15%;
+    border-radius: 5%;
+}
+#voltar:hover {
+    text-decoration: underline;
+    background-color: #ce9d22;
+}
+.TTLbio {
+    position: absolute;
+    width: 50%;
+    top: 5%;
+    left: 25%;
+    right: 25% ;                                                                   
+    justify-content: center;
+    border-radius: 5%;
+    background-color: #ce9d20;
+}
+.TXTbio {
+    position: absolute;
+    width: 90%;
+    top: 25%;
+    left: 5%;
+    right: 5%;
+    font-size: 20px;
+}
+hr {
+    border: none;        
+    height: 3px;         
+    background-color: black;
+    width: 100%;        
+}
+.imgBioR {
+    float: right;
+    width: 30%;
+    height: 30%;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5%;
+    border: solid black;
+}
+
+.imgBioL {
+    float: left;
+    width: 30%;
+    height: 30%;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5%;
+    border: solid black;
+}
+/* ==========================
+       FIM PAGINA BIOGRAFIA
+   ========================== */
+/* ==========================
+      PAGINA DISCOGRAFIA
+   ========================== */
+
+.FTalbum {
+    width: 20%;
+    height: 20%;
+    margin: 10px;
+    transition: width 0.5s, height 0.5s;
+}
+.FTalbum:hover {
+    width: 50%;
+    height: 50%;
+    
+}
+.albuns {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+.tudo {
+    background-color: #f4c54e;
+    border-radius: 20px;
+    margin: 0.5%;
+    padding: 2%;
+    transition: background-color 0.5s;
+}
+.tudo:hover {
+    background-color: #e1ac24;
+}
+/* ==========================
+       FIM PAGINA DISCOGRAFIA
+   ========================== */
+/* ==========================
+      PAGINA GRUPO MUSICAL
+   ========================== */
+
+   .TTLbanda {
+    position: absolute;
+    width: 50%;
+    top: 5%;
+    left: 25%;
+    right: 25% ;                                                                   
+    border-radius: 5%;
+    background-color: #ce9d20;
+}
+.TXTbanda {
+    position: absolute;
+    width: 90%;
+    top: 25%;
+    left: 5%;
+    right: 5%;
+    font-size: 20px;
+}
+/* ==========================
+       FIM GRUPO MUSICAL
+   ========================== */
+/* ==========================
+      PAGINA PERFIS
+   ========================== */
+
+#perfis {
+    position: fixed;
+    width: 100%;
+    height: auto;
+}
+.Ico {
+    border-radius: 100%;
+    height: 25%;
+    width: 10%;
+    margin: 7%;
+    border: solid black 2px;
+
+    transition: background-color 0.5s;
+}
+.Ico:hover {
+    background-color: #ff7300;
+    border: solid white 2px;
+}
+.Ico2 {
+    border-radius: 100%;
+    height: 25%;
+    width: 10%;
+    margin-left: 11%;
+    margin-right: 11%;
+    border: solid black 2px;
+
+    transition: background-color 0.5s;
+}
+.Ico2:hover {
+    background-color: #ff7300;
+    border: solid white 2px;
+}
